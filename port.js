@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
-document.addEventListener('DOMContentLoaded', () => {
+
     // Add this line right here:
     document.body.classList.add('js-enabled');
 
@@ -70,22 +70,45 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // --- Mobile Responsive Navigation Menu Toggle ---
-    const mobileMenuBtn = document.getElementById('mobile-menu');
-    const navLinksList = document.querySelector('.nav-links');
+    // --- Mobile Responsive Navigation Menu Toggle 
+    //const mobileMenuBtn = document.getElementById('mobile-menu');
+   // const mobileMenuBtn = document.getElementById('nav links');
+    
+
+   // mobileMenuBtn.addEventListener('click', () => {
+   //     mobileMenuBtn.classList.toggle('active');
+   //     navLinksList.classList.toggle('active');
+   // });
+
+    // Close mobile overlay on specific page navigation clicks
+  //  document.querySelectorAll('.nav-links a').forEach(link => {
+  //      link.addEventListener('click', () => {
+  //          mobileMenuBtn.classList.remove('active');
+  //          navLinksList.classList.remove('active');
+  //      });
+  //  });---
+
+// --- Mobile Responsive Navigation Menu Toggle ---
+const mobileMenuBtn = document.getElementById('mobile-menu');
+const navLinksList = document.querySelector('.nav-links');
+
+if (mobileMenuBtn && navLinksList) {
 
     mobileMenuBtn.addEventListener('click', () => {
         mobileMenuBtn.classList.toggle('active');
         navLinksList.classList.toggle('active');
     });
-
-    // Close mobile overlay on specific page navigation clicks
+    
     document.querySelectorAll('.nav-links a').forEach(link => {
         link.addEventListener('click', () => {
             mobileMenuBtn.classList.remove('active');
             navLinksList.classList.remove('active');
         });
     });
+
+}
+
+
 
     // --- Scroll Triggered Content Reveal Engine ---
     const revealElements = document.querySelectorAll('.reveal');
@@ -105,4 +128,4 @@ document.addEventListener('DOMContentLoaded', () => {
     revealElements.forEach(element => {
         revealOnScrollObserver.observe(element);
     });
-});
+})
