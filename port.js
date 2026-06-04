@@ -70,23 +70,25 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // --- Mobile Responsive Navigation Menu Toggle 
-    //const mobileMenuBtn = document.getElementById('mobile-menu');
-   // const mobileMenuBtn = document.getElementById('nav links');
+    //--- Mobile Responsive Navigation Menu Toggle 
+    const mobileMenuBtn = document.getElementById('mobile-menu');
+   const mobileMenuBtn = document.getElementById('nav links');
     
 
-   // mobileMenuBtn.addEventListener('click', () => {
-   //     mobileMenuBtn.classList.toggle('active');
-   //     navLinksList.classList.toggle('active');
-   // });
+   mobileMenuBtn.addEventListener('click', () => {
+        mobileMenuBtn.classList.toggle('active');
+        navLinksList.classList.toggle('active');
+    });
 
-    // Close mobile overlay on specific page navigation clicks
-  //  document.querySelectorAll('.nav-links a').forEach(link => {
-  //      link.addEventListener('click', () => {
-  //          mobileMenuBtn.classList.remove('active');
-  //          navLinksList.classList.remove('active');
-  //      });
-  //  });---
+     //Close mobile overlay on specific page navigation clicks
+    document.querySelectorAll('.nav-links a').forEach(link => {
+        link.addEventListener('click', () => {
+            mobileMenuBtn.classList.remove('active');
+            navLinksList.classList.remove('active');
+        });
+    });
+
+
 
 // --- Mobile Responsive Navigation Menu Toggle ---
 const mobileMenuBtn = document.getElementById('mobile-menu');
@@ -105,8 +107,6 @@ if (mobileMenuBtn && navLinksList) {
             navLinksList.classList.remove('active');
         });
     });
-
-}
 
 
 
