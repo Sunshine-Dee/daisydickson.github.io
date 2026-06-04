@@ -72,7 +72,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     //--- Mobile Responsive Navigation Menu Toggle 
     const mobileMenuBtn = document.getElementById('mobile-menu');
-   const mobileMenuBtn = document.getElementById('nav links');
+   
     
 
    mobileMenuBtn.addEventListener('click', () => {
@@ -95,19 +95,18 @@ const mobileMenuBtn = document.getElementById('mobile-menu');
 const navLinksList = document.querySelector('.nav-links');
 
 if (mobileMenuBtn && navLinksList) {
-
     mobileMenuBtn.addEventListener('click', () => {
         mobileMenuBtn.classList.toggle('active');
         navLinksList.classList.toggle('active');
     });
-    
+
     document.querySelectorAll('.nav-links a').forEach(link => {
         link.addEventListener('click', () => {
             mobileMenuBtn.classList.remove('active');
             navLinksList.classList.remove('active');
         });
     });
-
+}
 
 
     // --- Scroll Triggered Content Reveal Engine ---
@@ -128,4 +127,4 @@ if (mobileMenuBtn && navLinksList) {
     revealElements.forEach(element => {
         revealOnScrollObserver.observe(element);
     });
-})
+});
