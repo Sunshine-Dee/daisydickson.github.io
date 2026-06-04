@@ -823,7 +823,7 @@ body {
     }
 
     .nav-links.active {
-        transform: translateY(-150%);
+        transform: translateY(0);
     }
 
     .footer-content {
